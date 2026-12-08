@@ -1,0 +1,149 @@
+{
+  "initial_values": {
+    "company_name": "Tiger",
+    "product_name": "IoT sensors piece",
+    "bu": "Edge",
+    "intel_contact": "Azhuvath, RajeevX",
+    "isv_contact": "",
+    "crm_contact": "",
+    "value_proposition": "The engagement matters as it offers a vision model built on the Intel stack for understanding environments, reducing load and making it ready for other inferences.",
+    "use_case": "- IoT sensors piece\n- vision-driven solution\n- retail space",
+    "ai_workload": "CV, GenAI",
+    "intel_software_stack": "",
+    "models": "- Vision model\n- Scene graph\n- Confirmation model",
+    "model_optimizations": "INT4, INT8",
+    "os": "ubuntu 24",
+    "intel_target_hardware": "",
+    "performance_metrics": "- p95 latency\n- accuracy",
+    "success_criteria": "- Reduce p95 latency below 80 ms\n- Maintain baseline accuracy",
+    "dependencies": ""
+  },
+  "fields": {
+    "company_name": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "Tiger"
+      },
+      "rule_default": null
+    },
+    "product_name": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "IoT sensors piece"
+      },
+      "rule_default": null
+    },
+    "bu": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "Edge"
+      },
+      "rule_default": null
+    },
+    "intel_contact": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "Azhuvath, RajeevX"
+      },
+      "rule_default": null
+    },
+    "isv_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "crm_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "value_proposition": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "The engagement matters as it offers a vision model built on the Intel stack for understanding environments, reducing load and making it ready for other inferences."
+      },
+      "rule_default": null
+    },
+    "use_case": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "- IoT sensors piece\n- vision-driven solution\n- retail space"
+      },
+      "rule_default": null
+    },
+    "ai_workload": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "CV, GenAI"
+      },
+      "rule_default": null
+    },
+    "intel_software_stack": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "models": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "- Vision model\n- Scene graph\n- Confirmation model"
+      },
+      "rule_default": null
+    },
+    "model_optimizations": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "INT4, INT8"
+      },
+      "rule_default": null
+    },
+    "os": {
+      "status": "single",
+      "preselect": "user_prompt",
+      "candidates": {
+        "user_prompt": "ubuntu 24"
+      },
+      "rule_default": null
+    },
+    "intel_target_hardware": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "performance_metrics": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "- p95 latency\n- accuracy"
+      },
+      "rule_default": null
+    },
+    "success_criteria": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "- Reduce p95 latency below 80 ms\n- Maintain baseline accuracy"
+      },
+      "rule_default": null
+    },
+    "dependencies": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    }
+  }
+}

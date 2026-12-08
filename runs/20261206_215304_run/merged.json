@@ -1,0 +1,148 @@
+{
+  "initial_values": {
+    "company_name": "",
+    "product_name": "HealthAVC",
+    "bu": "Edge",
+    "intel_contact": "",
+    "isv_contact": "- ccs (Nanox Vision Ltd. staff)\n- monai (Nanox Vision Ltd. staff)",
+    "crm_contact": "",
+    "value_proposition": "HealthAVC automates the detection and classification of aortic valve calcification from routine chest CT scans, improving diagnostic accuracy and supporting timely intervention.",
+    "use_case": "- Aortic valve calcification detection\n- Valve classification",
+    "ai_workload": "CV",
+    "intel_software_stack": "",
+    "models": "- Custom U-Net\n- DenseNet",
+    "model_optimizations": "INT4, INT8, FP16, FP32",
+    "os": "Linux Ubuntu 22.04 – running Docker container",
+    "intel_target_hardware": "",
+    "performance_metrics": "- Accuracy\n- Throughput (FPS)",
+    "success_criteria": "- Maintain baseline accuracy\n- Achieve high inference throughput on edge device",
+    "dependencies": ""
+  },
+  "fields": {
+    "company_name": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "product_name": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "HealthAVC"
+      },
+      "rule_default": null
+    },
+    "bu": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Edge"
+      },
+      "rule_default": null
+    },
+    "intel_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "isv_contact": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- ccs (Nanox Vision Ltd. staff)\n- monai (Nanox Vision Ltd. staff)"
+      },
+      "rule_default": null
+    },
+    "crm_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "value_proposition": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "HealthAVC automates the detection and classification of aortic valve calcification from routine chest CT scans, improving diagnostic accuracy and supporting timely intervention."
+      },
+      "rule_default": null
+    },
+    "use_case": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Aortic valve calcification detection\n- Valve classification"
+      },
+      "rule_default": null
+    },
+    "ai_workload": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "CV"
+      },
+      "rule_default": null
+    },
+    "intel_software_stack": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "models": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Custom U-Net\n- DenseNet"
+      },
+      "rule_default": null
+    },
+    "model_optimizations": {
+      "status": "rule default",
+      "preselect": "rule",
+      "candidates": {},
+      "rule_default": {
+        "value": "INT4, INT8, FP16, FP32",
+        "reason": "Default rule: CV model"
+      }
+    },
+    "os": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Linux Ubuntu 22.04 – running Docker container"
+      },
+      "rule_default": null
+    },
+    "intel_target_hardware": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "performance_metrics": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Accuracy\n- Throughput (FPS)"
+      },
+      "rule_default": null
+    },
+    "success_criteria": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Maintain baseline accuracy\n- Achieve high inference throughput on edge device"
+      },
+      "rule_default": null
+    },
+    "dependencies": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    }
+  }
+}

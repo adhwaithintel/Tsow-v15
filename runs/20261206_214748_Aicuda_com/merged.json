@@ -1,0 +1,152 @@
+{
+  "initial_values": {
+    "company_name": "Aicuda.com",
+    "product_name": "application solution oriented analytic platform",
+    "bu": "Edge",
+    "intel_contact": "",
+    "isv_contact": "Aicuda.com (ISV)",
+    "crm_contact": "",
+    "value_proposition": "Optimizing the Yolo26 model for edge devices and cloud environments to improve performance.",
+    "use_case": "Vehicle classification",
+    "ai_workload": "CV",
+    "intel_software_stack": "",
+    "models": "Yolo26",
+    "model_optimizations": "INT4, INT8, FP16, FP32",
+    "os": "Ubuntu 24.04LTS",
+    "intel_target_hardware": "Intel CPU Ultra9 285K (or Ultra 7/9 series) - proposed, Xeon 634/638 (or 6-series) in workstation and server in embedded skus with openVino",
+    "performance_metrics": "Throughput, FPS",
+    "success_criteria": "To compare the current i5/i7/xeon silver 4514/xeon gold 6538 with nvidia GPU (RTX from entry RTXA1000/RTX3050 to RTXA6000) performance.",
+    "dependencies": ""
+  },
+  "fields": {
+    "company_name": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Aicuda.com"
+      },
+      "rule_default": null
+    },
+    "product_name": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "application solution oriented analytic platform"
+      },
+      "rule_default": null
+    },
+    "bu": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Edge"
+      },
+      "rule_default": null
+    },
+    "intel_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "isv_contact": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Aicuda.com (ISV)"
+      },
+      "rule_default": null
+    },
+    "crm_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "value_proposition": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Optimizing the Yolo26 model for edge devices and cloud environments to improve performance."
+      },
+      "rule_default": null
+    },
+    "use_case": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Vehicle classification"
+      },
+      "rule_default": null
+    },
+    "ai_workload": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "CV"
+      },
+      "rule_default": null
+    },
+    "intel_software_stack": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "models": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Yolo26"
+      },
+      "rule_default": null
+    },
+    "model_optimizations": {
+      "status": "rule default",
+      "preselect": "rule",
+      "candidates": {},
+      "rule_default": {
+        "value": "INT4, INT8, FP16, FP32",
+        "reason": "Default rule: CV model"
+      }
+    },
+    "os": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Ubuntu 24.04LTS"
+      },
+      "rule_default": null
+    },
+    "intel_target_hardware": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Intel CPU Ultra9 285K (or Ultra 7/9 series) - proposed, Xeon 634/638 (or 6-series) in workstation and server in embedded skus with openVino"
+      },
+      "rule_default": null
+    },
+    "performance_metrics": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Throughput, FPS"
+      },
+      "rule_default": null
+    },
+    "success_criteria": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "To compare the current i5/i7/xeon silver 4514/xeon gold 6538 with nvidia GPU (RTX from entry RTXA1000/RTX3050 to RTXA6000) performance."
+      },
+      "rule_default": null
+    },
+    "dependencies": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    }
+  }
+}

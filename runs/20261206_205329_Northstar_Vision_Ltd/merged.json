@@ -1,0 +1,151 @@
+{
+  "initial_values": {
+    "company_name": "Northstar Vision Ltd.",
+    "product_name": "RoadSight",
+    "bu": "Cloud, Edge",
+    "intel_contact": "",
+    "isv_contact": "- John Doe (CEO)\n- Jane Smith (CTO)",
+    "crm_contact": "",
+    "value_proposition": "RoadSight is a foundational AI system that learns individual behavior, biology, and processes multimodal behavioral data with graph-based causal reasoning for personalized health, learning, and decision support. The platform optimizes cost, latency, privacy, and throughput on Intel's Architecture to deliver real-time, adaptive intelligence.",
+    "use_case": "- Road incident detection\n- Vehicle classification",
+    "ai_workload": "CV, NLP, LLM, GenAI, VLM, GNN, RecSys, Speech, Time-series, Multimodal",
+    "intel_software_stack": "OpenVINO, IPEX",
+    "models": "- BioBERT with LoRA Adapters: Base BioBERT-base-cased-v1.1 (110M params, medical domain) + personalized LoRA adapters (300K-1M params each)\n- GNN: 3-layer GNN (~1M params) for node classification and link prediction on behavioral graphs\n- TGN: Memory module + temporal attention (~3M params) for real-time behavior prediction on streaming graph events",
+    "model_optimizations": "INT4, FP16",
+    "os": "Ubuntu 24.04 LTS",
+    "intel_target_hardware": "",
+    "performance_metrics": "- throughput\n- FPS\n- end-to-end latency\n- p95/p99 latency\n- accuracy\n- recall\n- concurrency\n- memory\n- power\n- cost",
+    "success_criteria": "",
+    "dependencies": "- TSE-led optimization\n- Co-development"
+  },
+  "fields": {
+    "company_name": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Northstar Vision Ltd."
+      },
+      "rule_default": null
+    },
+    "product_name": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "RoadSight"
+      },
+      "rule_default": null
+    },
+    "bu": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Cloud, Edge"
+      },
+      "rule_default": null
+    },
+    "intel_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "isv_contact": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- John Doe (CEO)\n- Jane Smith (CTO)"
+      },
+      "rule_default": null
+    },
+    "crm_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "value_proposition": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "RoadSight is a foundational AI system that learns individual behavior, biology, and processes multimodal behavioral data with graph-based causal reasoning for personalized health, learning, and decision support. The platform optimizes cost, latency, privacy, and throughput on Intel's Architecture to deliver real-time, adaptive intelligence."
+      },
+      "rule_default": null
+    },
+    "use_case": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Road incident detection\n- Vehicle classification"
+      },
+      "rule_default": null
+    },
+    "ai_workload": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "CV, NLP, LLM, GenAI, VLM, GNN, RecSys, Speech, Time-series, Multimodal"
+      },
+      "rule_default": null
+    },
+    "intel_software_stack": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "OpenVINO, IPEX"
+      },
+      "rule_default": null
+    },
+    "models": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- BioBERT with LoRA Adapters: Base BioBERT-base-cased-v1.1 (110M params, medical domain) + personalized LoRA adapters (300K-1M params each)\n- GNN: 3-layer GNN (~1M params) for node classification and link prediction on behavioral graphs\n- TGN: Memory module + temporal attention (~3M params) for real-time behavior prediction on streaming graph events"
+      },
+      "rule_default": null
+    },
+    "model_optimizations": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "INT4, FP16"
+      },
+      "rule_default": null
+    },
+    "os": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Ubuntu 24.04 LTS"
+      },
+      "rule_default": null
+    },
+    "intel_target_hardware": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "performance_metrics": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- throughput\n- FPS\n- end-to-end latency\n- p95/p99 latency\n- accuracy\n- recall\n- concurrency\n- memory\n- power\n- cost"
+      },
+      "rule_default": null
+    },
+    "success_criteria": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "dependencies": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- TSE-led optimization\n- Co-development"
+      },
+      "rule_default": null
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "fields": [
+    {
+      "key": "company_name",
+      "label": "Company Name",
+      "owner": "llm",
+      "definition": "The external company (ISV) whose product is being optimised with Intel.",
+      "format": "Name only, one line."
+    },
+    {
+      "key": "product_name",
+      "label": "Product Name",
+      "owner": "llm",
+      "definition": "The named product, platform or solution being optimised.",
+      "format": "Name only, one line."
+    },
+    {
+      "key": "bu",
+      "label": "BU",
+      "owner": "llm",
+      "definition": "Intel business unit for the engagement: Cloud or Edge.",
+      "format": "Cloud | Edge | Cloud, Edge"
+    },
+    {
+      "key": "intel_contact",
+      "label": "Intel Contact",
+      "owner": "llm",
+      "definition": "Named Intel employees in the engagement.",
+      "format": "Array of people; each item: Name (Role)"
+    },
+    {
+      "key": "isv_contact",
+      "label": "ISV Contact",
+      "owner": "llm",
+      "definition": "Named people from the ISV company.",
+      "format": "Array of people; each item: Name (Title)"
+    },
+    {
+      "key": "crm_contact",
+      "label": "CRM Contact",
+      "owner": "python",
+      "definition": "Salesforce Contact record ID or Contact record URL. Found by Python, not by the model.",
+      "format": "15- or 18-character Contact ID, or Contact URL."
+    },
+    {
+      "key": "value_proposition",
+      "label": "Value Proposition",
+      "owner": "llm",
+      "definition": "Why this engagement matters: the problem solved, the benefit, and why Intel's platform or collaboration is relevant.",
+      "format": "One short paragraph (2-4 sentences) or 2-4 short '- ' bullets when there are distinct points."
+    },
+    {
+      "key": "use_case",
+      "label": "Use Case",
+      "owner": "llm",
+      "definition": "What the product does in practice: application domain and the distinct AI tasks.",
+      "format": "Array of short phrases; one item per independent use case."
+    },
+    {
+      "key": "ai_workload",
+      "label": "AI Workload",
+      "owner": "llm",
+      "definition": "High-level AI categories of the solution.",
+      "format": "Array of workload categories."
+    },
+    {
+      "key": "intel_software_stack",
+      "label": "Intel Software Stack",
+      "owner": "llm",
+      "definition": "Intel software products explicitly named for the optimisation or deployment path.",
+      "format": "Array of Intel software product names."
+    },
+    {
+      "key": "models",
+      "label": "Models",
+      "owner": "llm",
+      "definition": "Named AI/ML models and architectures used or planned.",
+      "format": "Array of model names or roles; preserve exact names and versions."
+    },
+    {
+      "key": "model_optimizations",
+      "label": "Model Optimizations",
+      "owner": "llm",
+      "definition": "Precision formats explicitly mentioned for the optimised models.",
+      "format": "Array of precision formats."
+    },
+    {
+      "key": "os",
+      "label": "OS",
+      "owner": "llm",
+      "definition": "Operating system and version of the workload environment.",
+      "format": "One line in most cases."
+    },
+    {
+      "key": "intel_target_hardware",
+      "label": "Intel Target Hardware",
+      "owner": "llm",
+      "definition": "Intel hardware that is targeted, preferred, proposed or evaluated for the optimisation.",
+      "format": "Array of Intel platforms; preserve status in each item."
+    },
+    {
+      "key": "performance_metrics",
+      "label": "Performance Metrics",
+      "owner": "llm",
+      "definition": "Names of the measures used to judge performance (not their target values).",
+      "format": "Array of metric names; group sub-metrics in parentheses."
+    },
+    {
+      "key": "success_criteria",
+      "label": "Success Criteria",
+      "owner": "llm",
+      "definition": "Measurable targets and the conditions under which they apply.",
+      "format": "Array of targets or acceptance conditions."
+    },
+    {
+      "key": "dependencies",
+      "label": "Dependencies",
+      "owner": "llm",
+      "definition": "Who leads the optimisation, plus explicitly required availability items.",
+      "format": "Array of approved dependency items."
+    }
+  ],
+  "sections": {
+    "Engagement overview": [
+      "company_name",
+      "product_name",
+      "bu",
+      "value_proposition",
+      "use_case"
+    ],
+    "Key contacts": [
+      "intel_contact",
+      "isv_contact",
+      "crm_contact"
+    ],
+    "Targeted AI approach": [
+      "ai_workload",
+      "models",
+      "model_optimizations",
+      "intel_software_stack",
+      "os",
+      "intel_target_hardware"
+    ],
+    "Performance and delivery": [
+      "performance_metrics",
+      "success_criteria",
+      "dependencies"
+    ]
+  },
+  "pdf_template_cells_(1404x992_px_grid)": {
+    "company_name": [
+      67,
+      90,
+      489,
+      124
+    ],
+    "product_name": [
+      489,
+      90,
+      912,
+      124
+    ],
+    "bu": [
+      912,
+      90,
+      1336,
+      124
+    ],
+    "intel_contact": [
+      371,
+      167,
+      677,
+      197
+    ],
+    "isv_contact": [
+      371,
+      198,
+      677,
+      229
+    ],
+    "crm_contact": [
+      371,
+      230,
+      677,
+      260
+    ],
+    "value_proposition": [
+      67,
+      304,
+      677,
+      621
+    ],
+    "use_case": [
+      1011,
+      167,
+      1336,
+      235
+    ],
+    "ai_workload": [
+      1011,
+      236,
+      1336,
+      304
+    ],
+    "intel_software_stack": [
+      1011,
+      305,
+      1336,
+      358
+    ],
+    "models": [
+      1011,
+      359,
+      1336,
+      413
+    ],
+    "model_optimizations": [
+      1011,
+      414,
+      1336,
+      467
+    ],
+    "os": [
+      1011,
+      468,
+      1336,
+      521
+    ],
+    "intel_target_hardware": [
+      1011,
+      522,
+      1336,
+      575
+    ],
+    "performance_metrics": [
+      67,
+      787,
+      421,
+      911
+    ],
+    "success_criteria": [
+      421,
+      787,
+      980,
+      911
+    ],
+    "dependencies": [
+      980,
+      787,
+      1336,
+      911
+    ]
+  },
+  "llm_call_groups_when_3_calls": [
+    [
+      "company_name",
+      "product_name",
+      "bu",
+      "intel_contact",
+      "isv_contact",
+      "value_proposition"
+    ],
+    [
+      "use_case",
+      "ai_workload",
+      "models",
+      "intel_software_stack",
+      "model_optimizations",
+      "os",
+      "intel_target_hardware"
+    ],
+    [
+      "performance_metrics",
+      "success_criteria",
+      "dependencies"
+    ]
+  ]
+}

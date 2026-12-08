@@ -1,0 +1,11 @@
+{"company_name":"Acme Analytics","product_name":"Acme Vision Agent","bu":"Edge",
+"intel_contact":"- Jane Doe (TSE)\n- Sam Lee (IEM)","isv_contact":"- John Roe (Head of Data Science)\n- Mia Poe (CTO)",
+"crm_contact":"https://intel.lightning.force.com/lightning/r/Opportunity/006Ho00000bIPeoIAG/view",
+"value_proposition":"Acme's vision agent reduces manual monitoring of traffic cameras and accelerates incident response. Optimising it on Intel Xeon could enable lower-cost on-premises deployment across smart-city sites. It is deployed from single-camera sites to 800+ camera cities.",
+"use_case":"- Real-time traffic incident detection\n- Natural-language video search\n- Automated incident reports",
+"ai_workload":"CV, VLM","intel_software_stack":"OpenVINO, OpenVINO GenAI, Intel DL Streamer",
+"models":"CV: YOLOv9\nVLM: Qwen3-VL-8B (main)\nCandidate: Qwen2.5-VL-7B","model_optimizations":"INT4, INT8, FP16, FP32",
+"os":"Ubuntu 24.04 LTS","intel_target_hardware":"Intel Xeon 6 (Granite Rapids) - proposed\nIntel Arc Pro B70 x2 - proposed",
+"performance_metrics":"- Inference latency (detection, end-to-end)\n- Accuracy\n- Throughput (concurrent streams, FPS)",
+"success_criteria":"- YOLOv9 target < 50 ms per frame\n- VLM end-to-end <= 1500 ms\n- Maintain baseline accuracy after optimization\n- Target 16 concurrent cameras at 15-20% burst duty cycle",
+"dependencies":"- Co-development\n- Hardware availability"}

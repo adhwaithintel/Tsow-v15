@@ -1,0 +1,150 @@
+{
+  "initial_values": {
+    "company_name": "Northstar Vision Ltd.",
+    "product_name": "RoadSight",
+    "bu": "Edge",
+    "intel_contact": "",
+    "isv_contact": "Speaker (ISV Staff)",
+    "crm_contact": "",
+    "value_proposition": "The solution improves the efficiency of agro product sorting by identifying and eliminating Non-Tobacco Related Material (NTRM) in real-time, leveraging AI/ML for quality check on conveyor belts.",
+    "use_case": "- AI Assisted Quality check\n- Real-Time Identification\n- NTRM rejection",
+    "ai_workload": "CV",
+    "intel_software_stack": "",
+    "models": "- Segmentation\n- Classification\n- FRCNN\n- ResNet\n- Shallow net\n- SVMs and ResNet 34",
+    "model_optimizations": "INT4, INT8, FP16, FP32",
+    "os": "Ubuntu 22.04",
+    "intel_target_hardware": "",
+    "performance_metrics": "- accuracy\n- concurrency",
+    "success_criteria": "- Maintain baseline accuracy\n- Improve overall efficiency based on historical data",
+    "dependencies": ""
+  },
+  "fields": {
+    "company_name": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Northstar Vision Ltd."
+      },
+      "rule_default": null
+    },
+    "product_name": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "RoadSight"
+      },
+      "rule_default": null
+    },
+    "bu": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Edge"
+      },
+      "rule_default": null
+    },
+    "intel_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "isv_contact": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Speaker (ISV Staff)"
+      },
+      "rule_default": null
+    },
+    "crm_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "value_proposition": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "The solution improves the efficiency of agro product sorting by identifying and eliminating Non-Tobacco Related Material (NTRM) in real-time, leveraging AI/ML for quality check on conveyor belts."
+      },
+      "rule_default": null
+    },
+    "use_case": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- AI Assisted Quality check\n- Real-Time Identification\n- NTRM rejection"
+      },
+      "rule_default": null
+    },
+    "ai_workload": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "CV"
+      },
+      "rule_default": null
+    },
+    "intel_software_stack": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "models": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Segmentation\n- Classification\n- FRCNN\n- ResNet\n- Shallow net\n- SVMs and ResNet 34"
+      },
+      "rule_default": null
+    },
+    "model_optimizations": {
+      "status": "rule default",
+      "preselect": "rule",
+      "candidates": {},
+      "rule_default": {
+        "value": "INT4, INT8, FP16, FP32",
+        "reason": "Default rule: CV model"
+      }
+    },
+    "os": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Ubuntu 22.04"
+      },
+      "rule_default": null
+    },
+    "intel_target_hardware": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "performance_metrics": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- accuracy\n- concurrency"
+      },
+      "rule_default": null
+    },
+    "success_criteria": {
+      "status": "single",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Maintain baseline accuracy\n- Improve overall efficiency based on historical data"
+      },
+      "rule_default": null
+    },
+    "dependencies": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    }
+  }
+}

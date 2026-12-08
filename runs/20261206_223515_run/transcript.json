@@ -1,0 +1,120 @@
+{
+  "source": "transcript",
+  "label": "Meeting transcript",
+  "ok": false,
+  "error": "call 1: HTTP 400: {\"error\":\"Engine protocol predict request returned 400: {\\\"error\\\":{\\\"code\\\":400,\\\"message\\\":\\\"request (10392 tokens) exceeds the available context size (8192 tokens), try increasing it\\\",\\\"type\\\":\\\"exceed_context_size_error\\\",\\\"n_prompt_tokens\\\":10392,\\\"n_ctx\\\":8192}}\"}",
+  "fields": {
+    "company_name": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "product_name": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "bu": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "intel_contact": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "isv_contact": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "crm_contact": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "value_proposition": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "use_case": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "ai_workload": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "intel_software_stack": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "models": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "model_optimizations": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "os": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "intel_target_hardware": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "performance_metrics": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "success_criteria": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "dependencies": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    }
+  },
+  "meta": {
+    "calls": [
+      {
+        "fields": [
+          "company_name",
+          "product_name",
+          "bu",
+          "intel_contact",
+          "isv_contact",
+          "value_proposition",
+          "use_case",
+          "ai_workload",
+          "intel_software_stack",
+          "models",
+          "model_optimizations",
+          "os",
+          "intel_target_hardware",
+          "performance_metrics",
+          "success_criteria",
+          "dependencies"
+        ],
+        "error": "HTTP 400: {\"error\":\"Engine protocol predict request returned 400: {\\\"error\\\":{\\\"code\\\":400,\\\"message\\\":\\\"request (10392 tokens) exceeds the available context size (8192 tokens), try increasing it\\\",\\\"type\\\":\\\"exceed_context_size_error\\\",\\\"n_prompt_tokens\\\":10392,\\\"n_ctx\\\":8192}}\"}"
+      }
+    ],
+    "chars": 30816,
+    "warnings": []
+  }
+}

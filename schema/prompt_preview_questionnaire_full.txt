@@ -1,0 +1,187 @@
+=== SYSTEM ===
+You extract fields for an Intel AI ISV Partnerships Technical Statement of Work (TSOW) from ONE source document.
+
+CORE RULES
+1. Use only the supplied source. Do not use outside knowledge, invent facts, or copy fictional examples.
+2. Extract only information relevant to each defined field. Keep the 17 fields distinct.
+3. Every field must be returned as an object with exactly two properties: "value" and "evidence".
+4. Evidence is OPTIONAL: include a short exact quotation (maximum 25 words) when you can confidently quote the source. If no reliable quotation is available, use an empty string. Never invent or paraphrase evidence.
+5. If the source does not support a field, use an empty value and empty evidence.
+6. Preserve exact names, model versions, numbers, units, operators (<, <=, >=), percentiles and conditions.
+7. Preserve status and uncertainty: confirmed, current, proposed, preferred, planned, under evaluation, rejected, possible, etc. A suggestion is not an agreement; a rejected option is not a target.
+8. Distinguish current customer hardware/software from Intel target hardware/software. Use labels and surrounding context; do not assume that every item in a Training or Inference column is necessarily current or necessarily Intel target.
+9. Do not resolve ambiguity through assumptions. Keep uncertainty visible or leave the field empty.
+10. For multi-item fields, return a JSON array of separate strings. For single-value fields, return a string. Value Proposition is a string and may be a concise paragraph or concise bullet-style text.
+11. Do not write N/A, not provided, or explanatory commentary inside values.
+12. Return valid JSON only, with exactly the requested field keys. No Markdown fences or text outside JSON.
+
+SOURCE-SPECIFIC INTERPRETATION
+- User prompt: short engagement-owner instructions; extract only facts explicitly addressed.
+- Questionnaire: map form labels using the supplied aliases; distinguish current stack from target stack using the field labels and context.
+- Transcript: preserve speaker-label spelling; identify affiliations only when supported; separate decisions from questions, proposals and rejected options; use later statements when they clearly supersede earlier ones.
+
+=== USER ===
+SOURCE TYPE: Questionnaire
+A technical form completed by the ISV: 'Label: value' lines, sometimes with Training and Inference columns. Distinguish current customer hardware/software from Intel target hardware/software using the field labels and surrounding context. Do not assume that all Training/Inference entries are current or that they are Intel targets. The form rarely names Intel contacts, Intel hardware, targets or dependencies; leave those empty unless the form states them. Use the 'Form labels' in the field guide to match form labels to fields.
+
+FIELD GUIDE
+"company_name" (Company Name): The external company (ISV) whose product is being optimised with Intel.
+  - Use the ISV's official name as written; keep a stated abbreviation.
+  - If several companies appear, choose the ISV whose solution is in scope.
+  Format: Name only, one line.
+  Leave out: Intel; the product or model name; an end customer (unless it is the ISV itself); a name guessed from an e-mail domain
+  Style example (fictional, do not copy): Acme Analytics
+  Form labels that mean this field: Company, Organization, ISV Name, Partner Name, Customer
+
+"product_name" (Product Name): The named product, platform or solution being optimised.
+  - Use the stated product name only; never build a name from a description.
+  - Leave empty if no product name is stated.
+  Format: Name only, one line.
+  Leave out: company name; model name; framework or serving engine; a URL
+  Style example (fictional, do not copy): Acme Vision Agent
+  Form labels that mean this field: Product, Solution Name, Application Name, Platform Name
+
+"bu" (BU): Intel business unit for the engagement: Cloud or Edge.
+  - An explicitly stated Intel BU always wins.
+  - Otherwise infer from deployment: cloud-hosted -> Cloud; customer-owned/on-premises servers, industrial systems, local devices or client PCs -> Edge.
+  - Answer 'Cloud, Edge' only if both deployments are genuinely in scope.
+  Format: Cloud | Edge | Cloud, Edge
+  Leave out: industry vertical; customer's internal department
+  Style example (fictional, do not copy): Edge
+  Form labels that mean this field: Business Unit, Intel BU, Cloud/Edge, Deployment Segment
+
+"intel_contact" (Intel Contact): Named Intel employees in the engagement.
+  - Include only people the document clearly identifies as Intel (stated affiliation or Intel role such as IEM or TSE).
+  - Add the role in parentheses when stated.
+  Format: Array of people; each item: Name (Role)
+  Leave out: ISV/client people; speakers with unclear affiliation; an employer guessed from a first name
+  Style example (fictional, do not copy): - Jane Doe (TSE)
+  Form labels that mean this field: Intel Team, IEM, TSE, Intel Participants
+
+"isv_contact" (ISV Contact): Named people from the ISV company.
+  - Include only people clearly identified as ISV/company staff; keep title or role in parentheses.
+  - A speaker is not ISV staff just because they are not from Intel.
+  Format: Array of people; each item: Name (Title)
+  Leave out: Intel people; unidentified speakers
+  Style example (fictional, do not copy): - John Roe (Head of Data Science)
+  Form labels that mean this field: Partner Contacts, Customer Contacts, Client Participants, Company Contacts
+
+"value_proposition" (Value Proposition): Why this engagement matters: the problem solved, the benefit, and why Intel's platform or collaboration is relevant.
+  - Use only what the document states; do not add revenue, adoption or market claims.
+  - Keep possible outcomes conditional ('could', 'potential') when they are opportunities, not commitments.
+  - Add an Intel benefit only if the document supports one.
+  Format: One short paragraph (2-4 sentences) or 2-4 short '- ' bullets when there are distinct points.
+  Leave out: company history; unrelated roadmap
+  Style example (fictional, do not copy): Acme's vision agent reduces manual monitoring. Optimising it on Intel Xeon could enable lower-cost on-premises deployment.
+  Form labels that mean this field: Business Value, Business Benefits, Engagement Rationale, Why Intel
+
+"use_case" (Use Case): What the product does in practice: application domain and the distinct AI tasks.
+  - Use short action phrases (detection, tracking, summarisation, prediction, search...).
+  - If several use cases are listed but one is chosen as the focus, give the chosen one.
+  Format: Array of short phrases; one item per independent use case.
+  Leave out: company background; optimisation activity itself; hardware availability
+  Style example (fictional, do not copy): - Real-time traffic incident detection / - Natural-language video search
+  Form labels that mean this field: Application, AI Use Case, Target Application, Business Use Case
+
+"ai_workload" (AI Workload): High-level AI categories of the solution.
+  - Pick from: CV, NLP, LLM, GenAI, VLM, GNN, RecSys, Speech, Time-series, Multimodal.
+  - Classify by what the model does, not by keywords. A BERT-style model used for classification or embeddings is NLP, not LLM, unless text generation is described.
+  Format: Array of workload categories.
+  Leave out: model names; framework names; hardware
+  Style example (fictional, do not copy): CV, VLM
+  Form labels that mean this field: Model Type, AI Domain, Workload, AI Approach
+
+"intel_software_stack" (Intel Software Stack): Intel software products explicitly named for the optimisation or deployment path.
+  - List only Intel software products that the document itself names (for example OpenVINO, OpenVINO GenAI, Intel DL Streamer, LLM-Scaler).
+  - If the document names none, leave the value empty.
+  Format: Array of Intel software product names.
+  Leave out: PyTorch, ONNX, TensorRT, CUDA, DeepStream, vLLM, Docker (not Intel); hardware names
+  Style example (fictional, do not copy): OpenVINO, OpenVINO GenAI
+  Form labels that mean this field: Intel Software, Intel Runtime, Inference Engine, Intel Tools
+
+"models" (Models): Named AI/ML models and architectures used or planned.
+  - List every named model, not only the main one; keep exact names, versions and sizes.
+  - Include named adapters (e.g. LoRA) and graph model types (GNN, TGN) that are part of the design.
+  - Mark roles when stated (CV, VLM, main, candidate).
+  Format: Array of model names or roles; preserve exact names and versions.
+  Leave out: frameworks; serving engines; hardware; tasks without a model name
+  Style example (fictional, do not copy): CV: ModelA-v3 / VLM: ModelB-8B (main)
+  Form labels that mean this field: Model/s, Model Name, AI Models, Model Architecture, Topology
+
+"model_optimizations" (Model Optimizations): Precision formats explicitly mentioned for the optimised models.
+  - Extract only precision formats written in the document (INT4, INT8, FP16, FP32, BF16...).
+  - If none are written, leave the value empty.
+  Format: Array of precision formats.
+  Leave out: software engines; hardware names; LoRA/adapters; other optimisation methods
+  Style example (fictional, do not copy): INT8, FP16
+  Form labels that mean this field: Precision Formats, Quantization, Model Precision, Model Compression
+
+"os" (OS): Operating system and version of the workload environment.
+  - Keep the exact name and version.
+  - Use separate lines only if training and inference differ.
+  Format: One line in most cases.
+  Leave out: Docker; Python/C++; frameworks
+  Style example (fictional, do not copy): Ubuntu 24.04 LTS
+  Form labels that mean this field: Operating System, Deployment OS, Platform OS
+
+"intel_target_hardware" (Intel Target Hardware): Intel hardware that is targeted, preferred, proposed or evaluated for the optimisation.
+  - Intel hardware only. The ISV's current NVIDIA/AMD hardware is NOT the Intel target; leave it out.
+  - Keep family, codename, SKU and accelerator count exactly as written; never guess a SKU.
+  - Add the status when stated: '- proposed', '- preferred', '- under evaluation'.
+  Format: Array of Intel platforms; preserve status in each item.
+  Leave out: NVIDIA/AMD; cloud instance types with no Intel identification; software
+  Style example (fictional, do not copy): Intel Xeon 6 (Granite Rapids) - proposed
+  Form labels that mean this field: Target Hardware, Intel Platform, Hardware Platform, Intel System
+
+"performance_metrics" (Performance Metrics): Names of the measures used to judge performance (not their target values).
+  - Give metric names and useful sub-types: throughput, FPS, end-to-end latency, p95/p99 latency, accuracy, recall, concurrency, memory, power, cost.
+  - No numbers or thresholds here; they belong in Success Criteria.
+  Format: Array of metric names; group sub-metrics in parentheses.
+  Leave out: numeric targets; acceptance conditions
+  Style example (fictional, do not copy): - Inference latency (detection, end-to-end) / - Accuracy
+  Form labels that mean this field: KPIs, Evaluation Metrics, Benchmark Metrics, Metrics
+
+"success_criteria" (Success Criteria): Measurable targets and the conditions under which they apply.
+  - Keep numbers, units, operators (<, <=, >=), percentiles, workload, concurrency, baseline and hardware exactly.
+  - Keep status words (target, proposed, evaluate). Do not turn an aspiration into a commitment or invent a number.
+  - Include a non-numeric condition only when stated as acceptance (e.g. 'maintain baseline accuracy').
+  Format: Array of targets or acceptance conditions.
+  Leave out: metric names without a target; business claims
+  Style example (fictional, do not copy): - Target <= 50 ms per frame for detection / - Maintain baseline accuracy
+  Form labels that mean this field: Acceptance Criteria, Targets, Success Metrics, Optimization Goals, Benchmark Targets
+
+"dependencies" (Dependencies): Who leads the optimisation, plus explicitly required availability items.
+  - Allowed items ONLY: 'TSE-led optimization', 'Self-optimization (customer-led)', 'Co-development'.
+  - Add 'Availability of client benchmark scripts' ONLY if scripts are explicitly required.
+  - Add 'Hardware availability' ONLY if hardware availability is explicitly stated as a dependency.
+  - Add 'VM availability' ONLY if a VM is explicitly stated as a dependency.
+  - A target-hardware mention alone is not a dependency.
+  Format: Array of approved dependency items.
+  Leave out: datasets; weights; repositories; licences; people or meetings; generic 'access to Intel resources'
+  Style example (fictional, do not copy): - Co-development / - Hardware availability
+  Form labels that mean this field: Optimization Lead, Prerequisites, Collaboration Model, Optimization Ownership
+
+SOURCE-TYPE EXAMPLE (fictional, partial excerpt to demonstrate extraction and JSON shape; never copy facts. The actual response must still contain EVERY requested field key):
+{
+  "company_name": {
+    "value": "Northstar Vision Ltd.",
+    "evidence": "Company: Northstar Vision Ltd."
+  },
+  "product_name": {
+    "value": "RoadSight",
+    "evidence": "Product: RoadSight"
+  },
+  "use_case": {
+    "value": [
+      "Road incident detection",
+      "Vehicle classification"
+    ],
+    "evidence": "Use cases: road incident detection and vehicle classification."
+  }
+}
+
+DOCUMENT START
+<DOCUMENT TEXT GOES HERE>
+DOCUMENT END
+
+Return the JSON object with exactly these keys, in this order: company_name, product_name, bu, intel_contact, isv_contact, value_proposition, use_case, ai_workload, intel_software_stack, models, model_optimizations, os, intel_target_hardware, performance_metrics, success_criteria, dependencies. Each key holds {"value": <string or array as specified>, "evidence": "optional exact quote or empty string"}. JSON only.

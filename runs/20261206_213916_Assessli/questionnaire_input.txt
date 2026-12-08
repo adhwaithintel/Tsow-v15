@@ -1,0 +1,33 @@
+[PAGE 1]
+Please provide the product details & short description on the Assessli is building a Large Behavioral Model (LBM) — a foundational AI system that learns individual behavior, biology,
+use case you want to optimize on Intel's Architecture? and real-world context to deliver real-time, adaptive intelligence. The platform processes multimodal behavioral data (text,
+telemetry, interactions) with graph-based causal reasoning for personalized health, learning, and decision support.
+Over the next 2–3 years, the core objective is to scale the behavioural data flywheel and LBM training while optimizing
+cost, latency, privacy, and throughput on Intel CPU.
+Partnering with Intel to optimize cost, latency, and throughput on Intel Xeon 6 architectures through OpenVINO deployment,
+enabling efficient inference, streaming behavioral graph updates, and high-performance deployment at scale.
+What are the frameworks used (TensorFlow, Caffe, Keras, Training / Research: PyTorch with PEFT/LoRA;
+etc.) Serving / Optimization targets: Currently default PyTorch + PEFT is in use, target is to OpenVINO and IPEX;
+Data / Streaming: [Kafka+Kraft] + Memgraph +MAGE 3; Python Version: 3.12;
+What are the topologies? (Alexnet, Inception, KerasNet etc.) BioBERT with LoRA Adapters: Base BioBERT-base-cased-v1.1 (110M params, medical domain) + personalized LoRA
+adapters (300K-1M params each) for user-specific routing
+Graph Neural Network (GNN): 3-layer GNN (~1M params) for node classification and link prediction on behavioral graphs
+Temporal Graph Networks (TGN): Memory module + temporal attention (~3M params) for real-time behavior prediction
+on streaming graph events
+Typical data formats or sources? (Video, image, speech file, Time-series behavioral telemetry, Text (conversational queries, medical notes), Graph structures (user-behavior
+others) relationships, causal links), Streaming events (user actions, health updates)
+What OS (windows/Linux/Unix, etc.) Backend: Ubuntu 24.04 LTS . Enterprise option: Linux on-prem.
+What are the languages used? (Python, C++, C etc.) Python (ML + services), TypeScript/JavaScript (web/admin)
+Workload details (Inference or Training) and a brief Real-time personalized intent classification (200 concurrent users) using BioBERT, Continual learning per user specific
+explanation adapters (lightweight fine-tuning) using LoRA. In-memory graph queries, GNN inference, temporal event processing using
+Memgraph and MAGE.
+Tools/Library Streaming + feature pipelines; vector DB + graph DB; ML Ops for experiment tracking, model registry, CI/CD; observability
+stack (metrics/tracing/logs) for inference SLOs.
+Is the solution on premise? Quantity of servers for training & Primary: Cloud + edge (mobile/PC). On-prem option: supported for regulated enterprise deployments.
+inference?
+Is the solution on CSP? Which instance and how many for Yes: AWS (c6i.8xlarge for BioBERT) and (c7i.16xlarge for Memgraph+GNNs) and GCP (Cloud Run and Cloud Jobs for
+training & inference? backend flows and processing with time taking queues).
+Current Training done on GPU / CPU? Provide H/W Details Training: Cloud-based GPU instances (AWS p4d/p5 with A100/H100) for base model training
+Current Inference done on GPU / CPU? Provide H/W Details Inference: Cloud-based CPU instances (AWS c6i/c7i)
+Company Revenue and Funding Revenue: 5.2M Funding : Yes. 400K USD
+intel. AI ISV Partnerships Intel Confidential Page 1 of 1

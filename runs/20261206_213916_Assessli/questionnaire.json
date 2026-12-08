@@ -1,0 +1,124 @@
+{
+  "source": "questionnaire",
+  "label": "Questionnaire",
+  "ok": true,
+  "error": null,
+  "fields": {
+    "company_name": {
+      "value": "Assessli",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "product_name": {
+      "value": "Large Behavioral Model (LBM) platform",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "bu": {
+      "value": "Cloud, Edge",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "intel_contact": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "isv_contact": {
+      "value": "No explicit ISV contacts mentioned",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "crm_contact": {
+      "value": "",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "value_proposition": {
+      "value": "Optimizing cost, latency, and throughput on Intel Xeon 6 architectures to enable efficient inference and high-performance deployment at scale.",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "use_case": {
+      "value": "- Real-time personalized intent classification\n- Continual learning per user-specific explanation adapters using LoRA",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "ai_workload": {
+      "value": "NLP, GenAI, Multimodal",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "intel_software_stack": {
+      "value": "OpenVINO, IPEX",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "models": {
+      "value": "- BioBERT-base-cased-v1.1 (110M params)\n- personalized LoRA adapters (300K-1M params each)\n- Graph Neural Network (GNN) with 3-layer architecture (~1M params)\n- Temporal Graph Networks (TGN) with memory module and temporal attention (~3M params)",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "model_optimizations": {
+      "value": "INT8, FP16",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "os": {
+      "value": "Ubuntu 24.04 LTS, Linux on-prem",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "intel_target_hardware": {
+      "value": "Intel Xeon 6 architectures - proposed",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "performance_metrics": {
+      "value": "Throughput, FPS, end-to-end latency (p95/p99)",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "success_criteria": {
+      "value": "- Optimize cost, latency, and throughput on Intel Xeon 6 architectures\n- Enable efficient inference and high-performance deployment at scale",
+      "evidence": "",
+      "evidence_status": "none"
+    },
+    "dependencies": {
+      "value": "- TSE-led optimization\n- Availability of client benchmark scripts",
+      "evidence": "",
+      "evidence_status": "none"
+    }
+  },
+  "meta": {
+    "calls": [
+      {
+        "fields": [
+          "company_name",
+          "product_name",
+          "bu",
+          "intel_contact",
+          "isv_contact",
+          "value_proposition",
+          "use_case",
+          "ai_workload",
+          "intel_software_stack",
+          "models",
+          "model_optimizations",
+          "os",
+          "intel_target_hardware",
+          "performance_metrics",
+          "success_criteria",
+          "dependencies"
+        ],
+        "latency_seconds": 32.75,
+        "finish_reason": "stop",
+        "raw_response": "{\n  \"company_name\": {\n    \"value\": \"Assessli\",\n    \"evidence\": \"\"\n  },\n  \"product_name\": {\n    \"value\": \"Large Behavioral Model (LBM) platform\",\n    \"evidence\": \"\"\n  },\n  \"bu\": {\n    \"value\": \"Cloud, Edge\",\n    \"evidence\": \"\"\n  },\n  \"intel_contact\": {\n    \"value\": [],\n    \"evidence\": \"\"\n  },\n  \"isv_contact\": {\n    \"value\": [\n      \"No explicit ISV contacts mentioned\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"value_proposition\": {\n    \"value\": \"Optimizing cost, latency, and throughput on Intel Xeon 6 architectures to enable efficient inference and high-performance deployment at scale.\",\n    \"evidence\": \"\"\n  },\n  \"use_case\": {\n    \"value\": [\n      \"Real-time personalized intent classification\",\n      \"Continual learning per user-specific explanation adapters using LoRA\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"ai_workload\": {\n    \"value\": [\n      \"NLP\",\n      \"GenAI\",\n      \"Multimodal\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"intel_software_stack\": {\n    \"value\": [\n      \"OpenVINO\",\n      \"IPEX\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"models\": {\n    \"value\": [\n      \"BioBERT-base-cased-v1.1 (110M params)\",\n      \"personalized LoRA adapters (300K-1M params each)\",\n      \"Graph Neural Network (GNN) with 3-layer architecture (~1M params)\",\n      \"Temporal Graph Networks (TGN) with memory module and temporal attention (~3M params)\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"model_optimizations\": {\n    \"value\": [\n      \"INT8\",\n      \"FP16\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"os\": {\n    \"value\": \"Ubuntu 24.04 LTS, Linux on-prem\",\n    \"evidence\": \"\"\n  },\n  \"intel_target_hardware\": {\n    \"value\": [\n      \"Intel Xeon 6 architectures - proposed\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"performance_metrics\": {\n    \"value\": [\n      \"Throughput, FPS, end-to-end latency (p95/p99)\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"success_criteria\": {\n    \"value\": [\n      \"Optimize cost, latency, and throughput on Intel Xeon 6 architectures\",\n      \"Enable efficient inference and high-performance deployment at scale\"\n    ],\n    \"evidence\": \"\"\n  },\n  \"dependencies\": {\n    \"value\": [\n      \"TSE-led optimization\",\n      \"Availability of client benchmark scripts\",\n      \"Hardware availability\"\n    ],\n    \"evidence\": \"\"\n  }\n}",
+        "schema_enforced": true,
+        "model": "qwen2.5-7b-instruct"
+      }
+    ],
+    "chars": 3427,
+    "warnings": []
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "initial_values": {
+    "company_name": "Assessli",
+    "product_name": "Large Behavioral Model (LBM) platform",
+    "bu": "Cloud, Edge",
+    "intel_contact": "Satish Kumar Reddy (TSE)",
+    "isv_contact": "No explicit ISV contacts mentioned",
+    "crm_contact": "",
+    "value_proposition": "Optimizing cost, latency, and throughput on Intel Xeon 6 architectures to enable efficient inference and high-performance deployment at scale.",
+    "use_case": "- Real-time personalized intent classification\n- Continual learning per user-specific explanation adapters using LoRA",
+    "ai_workload": "NLP, GenAI, Multimodal",
+    "intel_software_stack": "OpenVINO, IPEX",
+    "models": "- BioBERT-base-cased-v1.1 (110M params)\n- personalized LoRA adapters (300K-1M params each)\n- Graph Neural Network (GNN) with 3-layer architecture (~1M params)\n- Temporal Graph Networks (TGN) with memory module and temporal attention (~3M params)",
+    "model_optimizations": "INT8, FP16",
+    "os": "Ubuntu 24.04 LTS, Linux on-prem",
+    "intel_target_hardware": "Intel Xeon 6 architectures - proposed",
+    "performance_metrics": "Throughput, FPS, end-to-end latency (p95/p99)",
+    "success_criteria": "- Optimize cost, latency, and throughput on Intel Xeon 6 architectures\n- Enable efficient inference and high-performance deployment at scale",
+    "dependencies": "- TSE-led optimization\n- Availability of client benchmark scripts"
+  },
+  "fields": {
+    "company_name": {
+      "status": "agree",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Assessli",
+        "transcript": "Assessli"
+      },
+      "rule_default": null
+    },
+    "product_name": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Large Behavioral Model (LBM) platform",
+        "transcript": "Dotsin"
+      },
+      "rule_default": null
+    },
+    "bu": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Cloud, Edge",
+        "transcript": "Cloud"
+      },
+      "rule_default": null
+    },
+    "intel_contact": {
+      "status": "single",
+      "preselect": "transcript",
+      "candidates": {
+        "transcript": "Satish Kumar Reddy (TSE)"
+      },
+      "rule_default": null
+    },
+    "isv_contact": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "No explicit ISV contacts mentioned",
+        "transcript": "Suraj Biswa (CEO)"
+      },
+      "rule_default": null
+    },
+    "crm_contact": {
+      "status": "missing",
+      "preselect": null,
+      "candidates": {},
+      "rule_default": null
+    },
+    "value_proposition": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Optimizing cost, latency, and throughput on Intel Xeon 6 architectures to enable efficient inference and high-performance deployment at scale.",
+        "transcript": "Optimizing Dotsin's inference efficiency on Intel Xeon 6 Granite Rapids can significantly reduce p95 latency and cost, enabling Assessli to scale its AI solutions in regulated sectors like healthcare and enterprise HR."
+      },
+      "rule_default": null
+    },
+    "use_case": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Real-time personalized intent classification\n- Continual learning per user-specific explanation adapters using LoRA",
+        "transcript": "- personal digital twins\n- real-time personalized intent classification"
+      },
+      "rule_default": null
+    },
+    "ai_workload": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "NLP, GenAI, Multimodal",
+        "transcript": "LLM, NLP, GNN"
+      },
+      "rule_default": null
+    },
+    "intel_software_stack": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "OpenVINO, IPEX",
+        "transcript": "OpenVINO, Intel Extension for PyTorch (IPEX), Intel MKL"
+      },
+      "rule_default": null
+    },
+    "models": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- BioBERT-base-cased-v1.1 (110M params)\n- personalized LoRA adapters (300K-1M params each)\n- Graph Neural Network (GNN) with 3-layer architecture (~1M params)\n- Temporal Graph Networks (TGN) with memory module and temporal attention (~3M params)",
+        "transcript": "- BioBERT with LoRA adapters\n- 3-layer GNN\n- Temporal Graph Networks (TGN)"
+      },
+      "rule_default": null
+    },
+    "model_optimizations": {
+      "status": "agree",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "INT8, FP16",
+        "transcript": "INT8, BF16"
+      },
+      "rule_default": null
+    },
+    "os": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Ubuntu 24.04 LTS, Linux on-prem",
+        "transcript": "Ubuntu 24.04 LTS"
+      },
+      "rule_default": null
+    },
+    "intel_target_hardware": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Intel Xeon 6 architectures - proposed",
+        "transcript": "Intel Xeon 6 Granite Rapids - proposed"
+      },
+      "rule_default": null
+    },
+    "performance_metrics": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "Throughput, FPS, end-to-end latency (p95/p99)",
+        "transcript": "- throughput\n- p95 latency\n- accuracy (F1 score)"
+      },
+      "rule_default": null
+    },
+    "success_criteria": {
+      "status": "conflict",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- Optimize cost, latency, and throughput on Intel Xeon 6 architectures\n- Enable efficient inference and high-performance deployment at scale",
+        "transcript": "- throughput >= 180 sequences per second\n- p95 latency <= 150 milliseconds\n- accuracy (F1 score) >= 91.5%\n- sustaining all of that at 200 concurrent users"
+      },
+      "rule_default": null
+    },
+    "dependencies": {
+      "status": "agree",
+      "preselect": "questionnaire",
+      "candidates": {
+        "questionnaire": "- TSE-led optimization\n- Availability of client benchmark scripts",
+        "transcript": "- TSE-led optimization\n- Availability of client benchmark scripts\n- Co-development"
+      },
+      "rule_default": null
+    }
+  }
+}

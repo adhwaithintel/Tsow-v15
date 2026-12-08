@@ -1,0 +1,15 @@
+[SLIDE 1]
+Nota Vision Agent
+https://www.nota.ai/ai-solutions-notavisionagent
+Tech Questionnaire
+Product Description: Nota Vision Agent enables transportation authorities and smart city operators to automate traffic monitoring and incident management through AI-powered video intelligence. The solution continuously analyzes live traffic camera feeds to detect congestion, accidents, road hazards, and abnormal events in real time, generating actionable alerts and operational insights. By reducing manual monitoring efforts and accelerating incident response, the solution helps improve traffic flow, enhance public safety, optimize resource utilization, and support faster data-driven decision-making. It supports deployment on edge devices and on-premises infrastructure to deliver scalable, low-latency, and privacy-preserving video analytics.
+Current AI Framework: PyTorch, ONNX
+Current Serving Framework: vLLM, custom VLM serving framework.
+Current AI Software Stack: PyTorch, ONNX, TensorRT, DeepStream, CUDA, vLLM, Docker
+Model/s: Computer Vision (CV): YOLOv9 for real-time vehicle and person detection, tracking, traffic analytics, and incident identification. / Vision-Language Model (VLM): Qwen3-VL-8B for video understanding, incident summarisation, contextual reasoning, natural language search, and intelligent reporting.
+OS: Ubuntu 24.04 LTS
+Data Pipeline: Camera Streams / CCTV Video → Video Ingestion & Decoding → YOLOv9 (Computer Vision) for vehicle and pedestrian detection, tracking, and incident detection → Event & Metadata Extraction → Qwen3-VL-8B (Vision Language Model) for scene understanding, incident summarisation, contextual reasoning, and natural language queries → Alerts, Traffic Intelligence, Automated Reports, and Operator Dashboards deployed on edge devices and on-premises servers.
+Training | Inference
+Deployment Type: [Training] Mostly on on-premise / data center servers.; [Inference] Edge devices, workstations, and on-premises inference servers.
+Hardware: [Training] Nvidia RTX Series, H100, B300; [Inference] Mostly on Nvidia Jetson and NVIDIA RTX 6000.
+[NOTES] Deployment type by 2

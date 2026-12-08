@@ -1,0 +1,520 @@
+Azhuvath, RajeevX  0:13
+Ajit, shall we go ahead or we want to wait for some more time?
+
+Ajith  0:18
+No, very good, Rajiv. Sorry about that. We can get going.
+Tal, can you bring up the so piece you shared? Maybe we can start with that and then.
+The team character.
+
+Tarun Parandhaman  0:35
+Shut up.
+
+Azhuvath, RajeevX  0:37
+You want me to share it or you have it?
+
+Tarun Parandhaman  0:42
+I'm really sorry. Can you just share it because something is wrong with my computer?
+
+Azhuvath, RajeevX  0:47
+Yeah, yeah, no, no issues, no issues. I know there are quite a few Outlook issues and stuff people are facing.
+
+Tarun Parandhaman  0:50
+Oh, okay, okay. Yeah, because nothing is opening in from my end. It's like a small window where I'm not even able to see the names or anything.
+
+Azhuvath, RajeevX  0:52
+Yeah.
+
+Tarun Parandhaman  0:59
+So...
+
+Azhuvath, RajeevX  0:59
+Okay, okay, so I have the only thing is this is more like a PDF document, so it has some limitations in. Let me see if there should be a power presentation more, but.
+
+Tarun Parandhaman  1:01
+It.
+Now I am able to see it, Rajiv.
+
+Azhuvath, RajeevX  1:12
+Okay, okay, let me see if I can put it into a presentation mode present. Okay, so is this clear now?
+
+Tarun Parandhaman  1:19
+Yes.
+
+Azhuvath, RajeevX  1:20
+Okay, yeah, this was what was shared. That's what Shantanu was sometime back asking. So if you guys could give a little bit more, because ultimately we need to narrow down to one of them and then start optimising it.
+So I'm not sure who is more familiar with these three use cases, you know, which are listed here, you know.
+
+Tarun Parandhaman  1:42
+Yeah, so Ajit, would you like to take over this?
+
+Ajith  1:43
+Yeah.
+Yeah, perfect. So I just walked through it. And again, like you mentioned, Tiger is a service provider, right? But what we have
+
+Tarun Parandhaman  1:46
+The.
+
+Ajith  2:05
+The way we do it is, there's a lot of accelerators that get built, and some of these we're actually building into slightly more bundled solutions, as we call it, so that we can offer it across to some of our clients.
+on this there are three directions where there is a lot of us essentially where we're building pieces. As Tiger goes, just for some context, we have
+a lot of exposure to computer vision. So that is a field where we bring good scale and expertise across the industry, across some of the bigger retail names, etc. There is a lot of computer vision use cases.
+Products that we have deployed right at very, very good scale.
+And so using some of those expertise, we believe we can position ourselves in this vision space very, very strong. Now all of these use cases, one or two of them of course is vision based. The first one is
+This is basically a IoT sensors piece, right? So this is where we are trying to look at different sensors, use some of the information and then do some sort of simulation, etc.
+Here, the experience we bring is in terms of some of the work we have done in optimising the routes, etc., to try and see is there no collision, is there no, you know, bottleneck, etc. Those simulations are what we bring to the table.
+The second one is the one that looks is closest to what we wanted to present over here, which is more of a vision-driven solution. I'll walk through this in a little more detail in the next two, 3 minutes.
+But then quickly, the third one is in a retail space, right? So both of these would be in the back, one and two would be in the back, the three is in front, where it's more consumer facing, more of the action recognition.
+the marketing, the end cap, the pricing and all of that. In fact, one of our products is actually distributed world over for the answers to use, right? So this is a piece that we have collected over time as well in the vision space.
+that we were looking to position as a potential solution near product that we can take to market. But the second one is what I'll get back to right now. And this is the one where we were really
+looking to take this discussion forward right. Now what this is is a vision model but more in the predictive sense. So use a vision model, bring it into understanding, use this
+To now make sense of the environment, which means you can now look at your frames, have more cameras connected to it, you can make more inferences out of this, you can do more searches out of this, and that sort of a system is what we want.
+to deploy near edge. That is what the second piece was and this is what we wanted to bring forward. Any questions on this? Otherwise I have a couple of slides on that idea if I can just go through that in everything more detail.
+
+Azhuvath, RajeevX  6:29
+No, no, see, I think I'm just trying to understand is this because it more looks like Edge. See, because as I said last time also we have Edge client and data centre, you know. So the first two looks more like Edge. I'm not sure the third one is Ambient Retail Vision Agent. Is it also an Edge based or?
+
+Ajith  6:38
+Yeah.
+Yeah.
+The third will be generally a cloud based because we've done that and say 511 that sort of spaces. It's generally cloud based. Everything happens over there. It's the first tool that it's edge or near edge.
+
+Azhuvath, RajeevX  6:51
+Uh...
+Okay.
+Okay, okay, I got it. So, so...
+
+Ajith  7:15
+And we were really interested in the second, sorry, we were really interested in the second because from what we see and hear, this is an area where there is a lot of traction. We hear a lot of.
+
+Azhuvath, RajeevX  7:19
+Okay.
+Mhm.
+
+Ajith  7:34
+We hear a lot of requests where people say if you have a warehouse that needs two cameras, you can set it up, but you need to add one extra camera and then you need to increase another GPU load or something like that, right? Because it's heavily tied to something like that.
+whereas what we are trying to offer is a solution that's built on the Intel stack but what we are trying to say is it is going to do a vision in a more understanding based manner the Activision sort of space right so that we reduce the
+amount of load that we need on each inference, but also make it ready for other inferences that can happen. So that is what the second is, which is that a lot of our work is going towards right now.
+
+Azhuvath, RajeevX  8:33
+Okay, and what type of models are being used here? Is it like all computer vision models or it is a combination of vision plus NLP? Because I'm just trying to understand it is also seems to be placed on the edge, you know.
+
+Ajith  8:43
+But.
+Yeah, can I just share my screen one second? I just had one slide put together on this.
+
+Azhuvath, RajeevX  8:49
+Sure, sure, sure. Let me...
+Okay, let me, yeah, I have stopped sharing so you can you can share it.
+
+Ajith  8:59
+So this is just here. See, initially what we are going to look at is, I mean, the way you would typically do it is run at something like 30 FPS. You will have
+If it's a near edge device, you will probably have some sort of a GPU potentially. You'll have a limit of about 3 cameras running 30 FPS, do your detections, and then that generates events which you can then configure a manual workflows, right? What we are trying to build out over here is more of...
+you look at the screens initially, but then you build a scene graph, which is your activation pipeline. Now, this activation pipeline is essentially a scene graph, which is then going to say what you expect to see in the upcoming frames. And you just need a one frame per second
+after that to validate that everything is in place. And generally if you look at a pick and place sort of scenario, as long as you know that someone's picking and placing from here or the conveyor is moving in this speed, it is essentially trying to predict where it is going to be and then confirming that it is there.
+Right, which means now we can add on a lot more cameras into the same infrastructure, do a lower frame rate, but predict, and then keep the scene inside that context. What it also does is now it can expose the same graph to any other kind of querying that you might have.
+You might want to query using natural language for some other reason and all that, and all that would be exposed through something like this. This is what we were trying to go towards, right? Instead of going towards a 30 FPS sort of system, we run four to eight times those camera feeds.
+But then we're able to generate the more quality in terms of the reasoning that you have to write.
+This is the idea behind this game.
+
+Azhuvath, RajeevX  11:08
+Yeah, yeah.
+Okay, okay, yeah, I think see ultimately we will have to talk with respect to more than technology with respect to a business function as to I think that way your first slide had a little more business oriented manufacturing because AI defined manufacturing floor orchestrator.
+That's also a little bit technical because ultimately what it does is what probably the management might be more interested in from the perspective of approval perspective. But overall, if I understood correctly, you have a series of camera fields which you want to process.
+
+Ajith  11:38
+Yeah.
+
+Azhuvath, RajeevX  11:49
+and probably use the intelligence from each of them to start correlating or something like that. I can give you an example what I'm thinking. I don't know whether it's the same scenario where.
+
+Ajith  11:50
+Yeah.
+
+Azhuvath, RajeevX  11:59
+Someone in then, like, if an if a building is covered with eight cameras, you know you are moving around the building, but at the same time it has an intelligence to understand where you are at any point in time using the interpolation of the data from the cameras, you know.
+
+Ajith  12:18
+slightly different. I'll make it clear. So suppose someone is walking or a forklift is moving some product along the ground, right? Now in frame one, it detects that there's a forklift, it knows where it is.
+
+Azhuvath, RajeevX  12:20
+Okay.
+Huh?
+
+Ajith  12:37
+Now, then in number two, it again detects that it's moving in a particular direction. Now, instead of doing the same detection on every single frame, detecting your forklift, detecting each of the aspects, what it's lifting and all of that, if you can skip the next three frames and then say, I expect in frame four, this forklift
+
+Azhuvath, RajeevX  12:42
+Mhm.
+
+Ajith  12:58
+to be here. That is what you are building in terms of the scene graph. If you can do that, then all you need is not another detection on frame 4, but a confirmation that you see the forklift in that particular location. If you do that, you understand what is happening in the scene. Now what this gives you in a general vision
+Broader is that?
+Anyone can connect to this device and then is able to run a complex query. They're able to say, hey, what is moving? The focal lift is moving from A to B at this speed. It is more deviating by this much. They can run any natural language query on this as well. You will be able to run multiple cameras because now you're not
+doing all the thousands of CV detections on each of the frames, but rather you're skipping and then saying I will only look at these points to confirm that my understanding of the scene is correct. Now that intelligence behind this is what we're building. The same that we build that spatial temporal memory which is going to hold
+what is happening in the scene at any point in time so that all detections now come to a one FPS confirmation rather than detections on every frame. Right now we do detection everywhere, which is very very cumbersome, very very costly, right? If you can do this intelligently, now you can bring the scene understanding into a graph which can then be
+query for multiple reasons after that. That is, that's what we're trying to do here.
+
+Azhuvath, RajeevX  14:38
+Got it, got it. Yeah, I think, I think see from a use case perspective, it makes sense because see, we already have many customers who do not process every frame because it is typically not required because because typically a video has around 20 frames per second or even some of the cameras are higher than that actually.
+
+Ajith  14:48
+Yeah.
+Yeah, yeah.
+Yep, yep.
+
+Azhuvath, RajeevX  14:59
+Yeah.
+
+Ajith  15:01
+So when we build it for those cases, right, for example, we do a lot of this for Zeus and I mean for 511 and all those providers. Now, when we do it for all of them, we try to optimise to see how many maximum frames we can process per second.
+doing all the detections on the frame. So of course, we won't process every frame. We'll do at 20 FPS or 10 FPS, whatever is allowed by the hardware that we have. Here, what we're saying is you don't even need to do at that rate. You will do at a much lower rate and expose a scene understanding which then
+Let's you query your general questions about the scene as well.
+So, it's both in terms of optimising the number of cameras per device and exposing, you know, the entire scene to others.
+
+Azhuvath, RajeevX  15:59
+Got it, got it. Yeah, yeah, yeah. So are you expecting multiple, see, one is, as you said, more cameras with probably fewer frames per camera so that we are within that. And are we looking at multiple models also as part of this entire intelligence exercise? Because I'm assuming you are writing this metadata into some form of a local DB or something which people.
+
+Ajith  15:59
+That's what we're going to do.
+
+Azhuvath, RajeevX  16:23
+People can query against Tina.
+
+Ajith  16:25
+Yeah, that is correct. We will have something.
+
+Azhuvath, RajeevX  16:27
+Okay.
+Are we looking at multiple models also running when this is happening, this entire stuff, or is it more like a, you know, uh...
+
+Ajith  16:40
+Then what?
+
+Azhuvath, RajeevX  16:40
+More like meta segment anything type of model, where it's a single model, but it is capable enough to segment multiple information in one shot, you know.
+
+Ajith  16:47
+Yeah.
+Yeah, what we are looking to do is multiple smaller models. It won't be one larger model. It will be multiple smaller models, but it will also involve some reasoning on this near edge device. That is some LLM
+
+Azhuvath, RajeevX  16:56
+Got it.
+
+Ajith  17:10
+Locally, and I mean, as well.
+
+Azhuvath, RajeevX  17:14
+Got it, got it. Because, yeah, because see, if you really look at that, there are quite a few activities now happening in that system. One is basically the streaming of information coming from cameras through some protocol like RTSP or something, you know.
+
+Ajith  17:14
+It will involve that.
+Yeah.
+Yeah.
+
+Azhuvath, RajeevX  17:30
+The second is probably decode that happens typically because some of these protocols do encode on the camera side and it needs to be decoded. The third aspect if I understood correctly.
+Let us say we have 8 cameras and we are processing 3 frames per second type of a thing. Each of the frames goes through multiple models in order to...
+Generate a certain set of metadata and write it into a probably a database which somebody can query, you know.
+
+Ajith  18:05
+Correct. So think of it this way. If it's suppose earlier I was taking three cameras and I was detecting every second frame or whatever and doing some detection. Right now I might only do that level of detections one and every 20 or 30 frames. That might be sufficient.
+where in between I am just doing a much smaller model to do a confirmation. So instead of even doing one in every three or one in every five frames, I can do one in 20 or one in 100 frames and in between I run a much smaller model only for confirmation purpose so that I can
+accommodate more cameras. And now once I get the metadata inside, it is going to sit in some sort of a graph or DV or something like that, which can then be exposed to other services. Yes.
+
+Azhuvath, RajeevX  19:00
+Okay, okay. Is this is this like, like are you guys planning to, it's already an existing stuff that runs on any competitor hardware like Nvidia or is it just being thought through now as part of this solution, you know?
+
+Ajith  19:14
+So to be very honest, it is being thought through right now, but this is something that we have looked to design for a while, right? So there has been active work on some ideas, running it this way, that way, et cetera. Now is when we are making it formal to run it on the internal.
+
+Azhuvath, RajeevX  19:34
+Okay, okay. And because see, typically if you see, I don't know what type of a hardware we are looking at, but some of the edge systems that today comes up, you have three types of processors in that. You have the traditional CPUs which are required for any external connexion and stuff.
+where sequential computing is required, then you have integrated graphics that comes along with it, and then you have an NPU, which is a low power processor for certain type of activities actually. So I'm assuming you want to probably utilise all the three as part of the pipeline to ensure that.
+
+Ajith  20:06
+Yeah.
+That is correct.
+
+Azhuvath, RajeevX  20:15
+Okay, okay, yeah, I think, yeah, good, good.
+
+Ajith  20:17
+So we want to split some of the heavy burst into the graphics, which is going to be very rare, right? But we'll do that. Then at the same time, we want to shift some of the
+understanding and that reasoning part into the MPU, and we want to do the CPU for any decode and that sort of thing. Of course, if this is for the decode, then we go to the graphic unit for that reason.
+
+Azhuvath, RajeevX  20:54
+Got it, got it. Yeah, I think see the, yeah, yeah, got it. See, the only thing is in this type of utilisation of the holistic system, you know, you can't go in a synchronous fashion. You need to have an architecture which is more asynchronous in fashion, you know, where where the streams comes, you.
+
+Ajith  20:56
+But we want to make sure.
+Yeah.
+Yes, yes, yes, yes, second.
+Yes.
+Correct, yeah.
+Yes.
+
+Azhuvath, RajeevX  21:30
+Okay. Okay.
+
+Ajith  21:31
+That is very true. That sort of a structure we have on a typical, you know, straight pipeline in images coming in from multiple streams, decoding, running it into that sort of a queue based thing we've done near edge using the Jetson devices.
+which we have deployed as well, but here we are being more ambitious, right? We're saying we don't want to process everything. We want to be able to intelligently map and then just do a confirmatory cheque, right? And this would really boost the amount of information we gather as well from the CD.
+But yes, a heavy queue based async method from messaging board, something like that is what we use.
+
+Azhuvath, RajeevX  22:22
+Okay, okay. Yeah, so as part of the technical statement of work, we might have to see, I don't know, I have a concern because sometimes this needs a management approval because since it is being thought through as an accelerator as opposed to an existing accelerator, it might, because typically this type of development takes some time, you know, and in this programme, normally we try to close an optimization within 30 days from the day.
+
+Ajith  22:32
+Mm.
+Yeah.
+
+Azhuvath, RajeevX  22:47
+When a machine is assigned, you know, so, so that involves completing the solution, benchmarking, then finally presenting the benchmark data onto management for further approval and co-marketing activities. You know, that is a strict timeline that typically this programme follows, actually, so, so that's something I would leave.
+
+Ajith  22:49
+Yeah.
+Yeah, yeah.
+
+Azhuvath, RajeevX  23:07
+Shantanu to look into it, but from a overall technical perspective, we might have to write down some of the things that we have discussed in terms of how many cameras are you looking at, what type of a concurrency, like how many image like frames that you are planning to evaluate it architecturally, what do we want to go?
+
+Ajith  23:24
+Yeah, yeah.
+
+Azhuvath, RajeevX  23:27
+What do CPU should be doing? What should GPU integrated graphics should be doing and what NPU should be doing with respect to model? Then the question is, does Intel support? Because if you see CPU has the highest support, IGPU, a lot of things runs on IGPU, whereas when it comes to NPU, certain things only runs on NPU at percent, you know.
+
+Ajith  23:32
+Yeah.
+Mm.
+Mm.
+
+Azhuvath, RajeevX  23:49
+It's not that the hardware do not have the capability. Probably the model might not have been enabled. That needs to be validated per se, you know. So we need to go into one more level of definition so that we can also know because there are two ways. Let us say we put a certain model on NPU and if it is not supported, the...
+
+Ajith  23:57
+Yes.
+
+Azhuvath, RajeevX  24:08
+The traditional approach is that we request our engineering teams, our product teams, to basically enable it, you know, and that enablement takes some time, but if they feel that the model is used by many customers, they enable it, but if it is a once-off case, they might say that the investment worth putting it into enabling it in NPU is not.
+
+Ajith  24:14
+Right, right.
+
+Azhuvath, RajeevX  24:28
+Worth it, because there is only one customer who is asking for it, you know, so that discretion is with the product teams.
+
+Ajith  24:33
+Yeah, makes sense.
+Yeah.
+
+Azhuvath, RajeevX  24:37
+And they do not follow a specified timeline because they get such demands from thousands of customers, you know, so they need to prioritise it and stuff like that. Another alternative is that in case a model is not working, but there is an alternate model. I can give you some examples.
+
+Ajith  24:46
+Mm.
+
+Azhuvath, RajeevX  24:57
+So NVIDIA certain specific models on speech recognition, but it might not work on Intel, but then Whisper is a speech to text, you know, model which is an alternate to what exists with respect to NVIDIA or things like that, you know. So certain alternate things might work. So we'll have to see that and I think we'll have to go into deeper.
+
+Ajith  25:02
+Mm.
+Yeah, yeah.
+Yeah.
+
+Azhuvath, RajeevX  25:19
+where probably Shantanu might ask you for certain information which you can fill in and then so at present we are more comfortable going with two in your list. Is that correct?
+
+Ajith  25:33
+That is connected.
+
+Azhuvath, RajeevX  25:35
+Okay, and this being an edge case, mostly it will be something like Panther Lake or one of the processes. So let me ask you, when you deploy this, is this systems kept near to the more like in a warehouse or somewhere where this is being monitored in a...
+
+Ajith  25:53
+That is correct.
+That is correct. So the way I imagine is this is going to be in the warehouse, say next to your one of the conveyor units or something like that connected to about four to five or maybe 8 cameras and it's going to be processing all of this and then this then.
+
+Azhuvath, RajeevX  25:57
+Okay.
+Okay.
+
+Ajith  26:18
+You know, gets connected to rest of the cloud or rest of the network.
+
+Azhuvath, RajeevX  26:23
+Got it, got it. And does this have to follow any international standard with respect to vibrations and stuff? Because there are some systems which are basically it has to be a, I think there is an ISO certification or something on what is called hardened systems, you know.
+Uh...
+
+Ajith  26:42
+Right now, I don't have information on that, Rajiv, while being on you, but the ones that we have essentially deployed so far, we have not had any restrictions on vibrations or any of that.
+
+Azhuvath, RajeevX  26:58
+OKOK.
+
+Ajith  27:00
+It has not had that so far.
+
+Azhuvath, RajeevX  27:03
+Okay, and when it comes to cooling, these are systems which are air-cooled, is that correct?
+
+Ajith  27:08
+Yes, correct.
+
+Azhuvath, RajeevX  27:10
+Okay, okay, okay. Yeah, I think we have probably understood high level what you are trying to accomplish. I would leave now up to Shantanu to basically, as I said, we need more technical details which we will ask, how many cameras do you want in a system? What is the...
+
+Ajith  27:24
+Absolutely.
+
+Azhuvath, RajeevX  27:28
+number of frames you are planning to process it? What type of an image resolution are you planning to do? Is it like 512 by 512 or is it a high definition like 1024 by 1960 or something like that, you know? And then how many models do you want to go each of the frame?
+
+Ajith  27:42
+Yeah.
+
+Azhuvath, RajeevX  27:49
+how many models it wants to go, type of a thing, so that we know what type of a compute is required, because then only we can more or less decide what type of a hardware is required to process it, you know.
+
+Ajith  27:56
+Yeah, thanks.
+Yes, correct, yes, and I'll put thought into each of those, right? Even when I'm drawing this out, I'll put a little bit of thought from my side to say exactly what are we trying to do in each of these spaces, how much is gonna come in, what's gonna go out, and all of that, so that even Shantana has some initial.
+Uh, information on which you can ask questions, and then we can.
+
+Azhuvath, RajeevX  28:27
+See, the technical statement of work is a single page document, but it needs an architecture diagram or a solution diagram as an attachment, you know.
+
+Ajith  28:31
+Okay.
+Yeah, yeah, perfect.
+
+Azhuvath, RajeevX  28:38
+with it actually, yeah. So, Shantanu, I think that's all I had actually. I think overall we understand what it is there. So it is mostly going to be developed as part of this stuff. I don't think it is a existing solution that or an accelerator that we are trying to retrofit onto an Intel hardware, you know.
+
+Priyadarshi, ShantanuX  29:01
+Sure, sure, Rajiv. Also, whatever details you require from Ajit and team, I can just collect it from you and then I can drop an e-mail so that they can reply back.
+
+Azhuvath, RajeevX  29:11
+Yeah, it will be the whatever standard which we do. In this case, we said the number of cameras, the frames per camera that we are planning to deal, what is the image resolution that we are talking about, and how many models does each frame goes through, because that's important. So if you are loading 4 models versus we are loading 8 models, obviously the entire computer has to go through.
+a series of pipeline to process it, you know, and then what type of a latency are they looking at? So, as the image comes in an asynchronous pipeline, see latency might not be a major concern, but nevertheless, when A-frame comes, we should it be processed in three seconds.
+or things like that because if it is not processed real time, accumulation happens. So accumulation requires the information to be continuously maintained on the system, you know, and accumulation is never a great idea because once it starts accumulating too much, you know, the further stream pipeline becomes more complicated. So.
+
+Ajith  30:15
+Talking everywhere, yeah.
+
+Azhuvath, RajeevX  30:17
+Yeah, so as and when it comes, processing is the best thing, you know.
+Yeah, I think those are the type of the information we need in order to proceed. And looking at the edge, we'll have to finally decide probably something like a...
+Panther Lake or something. I don't know whether Nook based systems, what type of Nook based systems are available. We'll have to see. I think there are Panther Lake based Nooks available nowadays. So, so, so Ajit, Nook is basically more like a very small box, you know.
+
+Ajith  30:52
+Okay.
+
+Azhuvath, RajeevX  30:53
+It might be hardly some few centimetres by few centimetres, which acts as a processor box, you know.
+
+Ajith  31:03
+Mhm.
+
+Azhuvath, RajeevX  31:05
+Yeah, and then you attach a monitor in case you want, but if the solution doesn't need a monitor to monitor it, it information goes somewhere else, it still can be a headless mission also, you know.
+
+Ajith  31:16
+Yeah.
+
+Azhuvath, RajeevX  31:18
+OK, yeah, Shantanu, I think that's all I had, you know.
+
+Ajith  31:34
+Yes, please.
+
+Priyadarshi, ShantanuX  31:34
+which is required, I think you can mention it over there. And once it is approved internally, we will just require your approval on that as well. And then we can start looking forward to get the machines and start working.
+
+Ajith  31:48
+Yeah, I I get this architecture and the diagram going, and yeah, then we can keep refining of that next time, Sharmin. I'll get this done.
+
+Priyadarshi, ShantanuX  31:57
+Sure, sure. So, Rajiv, all these were three different use cases, right? So, are we moving with one or which one is the important one?
+
+Ajith  32:05
+I would suggest one something.
+
+Azhuvath, RajeevX  32:05
+No, they, yeah, yeah, yeah, I would also suggest one, and I think they have said second in the list, which is basically the, yeah, I define manufacturing floor orchestrator is the second one on that list, if you have that with you, actually, you know.
+
+Priyadarshi, ShantanuX  32:23
+Sure, sure, sure, yeah, yeah, noted. I think we can do that. I will share the TSO, then I can just write down what is need to be added from your end, then you can share it back to us.
+
+Ajith  32:35
+But.
+
+Azhuvath, RajeevX  32:39
+Anything else, Ajit, before we wind up?
+
+Ajith  32:42
+No, this is good, Rajiv. I get that architecture, that's going to be my focus. I want to get that vetted with you. And then, you know, we can go ahead with this.
+Yeah.
+
+Azhuvath, RajeevX  32:54
+Sure, sure, yeah. Once the solution diagram along with the TSAW is approved, then is when the system is granted, which you can access it from a remote location. We will, once that is done, I think all the procedure, how to connect and all will be mentioned to you, you know.
+
+Ajith  32:56
+Okay.
+Yeah.
+Okay.
+
+Azhuvath, RajeevX  33:15
+Yeah.
+
+Ajith  33:17
+I think.
+
+Azhuvath, RajeevX  33:18
+Yeah, anything else, Tarun, from your side or Manish?
+
+Tarun Parandhaman  33:19
+Thank you.
+Nothing from my end at the moment.
+
+Azhuvath, RajeevX  33:27
+Okay, I...
+
+Durgaiah, ManeeshX  33:27
+All good, all good, sir.
+
+Tarun Parandhaman  33:29
+Very good.
+
+Azhuvath, RajeevX  33:30
+Okay, then I think we can wind up, Shantanu.
+
+Tarun Parandhaman  33:34
+Yes.
+
+Priyadarshi, ShantanuX  33:34
+Sure, sure, sure, yeah. Thanks, thanks, Ajay, for your time. Thanks, Ajay. Thanks, Darun.
+
+Tarun Parandhaman  33:37
+Thank you so much, everyone. Chandra, we look forward to your e-mail.
+
+Azhuvath, RajeevX  33:38
+Yeah, thank you. Thank you.
+
+Ajith  33:40
+That.
+
+Priyadarshi, ShantanuX  33:41
+Yeah, yeah, I will I will send the e-mail.
+
+Tarun Parandhaman  33:43
+Thank you so much. Have a nice weekend. Bye-bye.
+
+Azhuvath, RajeevX  33:43
+Yeah, thank you. Thanks, bye.
+
+Priyadarshi, ShantanuX  33:44
+Yep, thanks, thanks.
+
+Ajith  33:45
+Thanks.

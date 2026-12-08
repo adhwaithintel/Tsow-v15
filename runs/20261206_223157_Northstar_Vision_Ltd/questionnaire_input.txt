@@ -1,0 +1,12 @@
+[SLIDE 1]
+What solutions or products developed – Just a summary: Solution overview / AI enabled NRTM Sorter (India’s First High capacity (2Ton+ AI sorter) / The Online Inspection & Rejection System (OIRS), powered with computer vision and Deep Learning, Intelligently identifies and recognizes pre-defined NTRMs and sends output to automation (Rejection) system for necessary action on the conveyor line. / It identifies & eliminates Non-Tobacco Related Material (NTRM) from reject stream / The system integrates both detection and rejection system using AI/ML so as to improve the overall efficiency based on historical data. / Given the increasing adoption of AI technologies in various industries, including Manufacturing 4.0  and in particular with Agro based products the market for NTRM AI Sorters is likely to experience a significant growth.
+What are the frameworks used (TensorFlow, Caffe, Keras, etc.) | TensorFlow and PyTorch ,
+What are the topologies? (Alexnet, Inception etc.) | Segmentation, Classification, FRCNN, ResNet, Shallow net, SVMs and ResNet 34.
+Typical data formats? Video, image, speech file, others? | Image
+What OS (windows/Linux/Unix, etc.) | Ubuntu 22.04
+What are the languages used? (Python, C++, C etc.) | Python
+Workload details | 1. AI Assisted Quality check of agro product on the conveyor belt / 2. It identifies & eliminates Non-Tobacco Related Material (NTRM) from reject stream / 3. Real-Time Identification (camera based) and NTRM rejection / 4. The system integrates both detection and rejection system using AI/ML so as to improve the overall efficiency based on historical data.
+Is the solution on premise? Quantity of servers for training & inference? | On-Premise
+Is the solution on CSP? Which instance and how many for training & inference? | NA
+Current Training  done on GPU / CPU ?  Provide  H/W Details | Nvidia A100
+Current Inference done on GPU / CPU? Provide  H/W Details | Nvidia RTX  4070

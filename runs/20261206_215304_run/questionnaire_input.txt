@@ -1,0 +1,15 @@
+[SLIDE 1]
+HealthAVC
+https://www.nanox.vision/
+Tech Questionnaire
+Product Description: HealthAVC is an AI-powered medical imaging solution that automatically detects, quantifies, and classifies aortic valve calcification from routine chest CT scans, enabling earlier identification and risk stratification of patients at risk of aortic stenosis. By leveraging existing imaging without requiring additional scans or disrupting clinical workflows, it helps improve diagnostic accuracy, supports timely intervention, and enhances healthcare efficiency and patient outcomes.
+Current AI Framework: The localization and segmentation models are from TensorFlow ( loaded by keras on PyTorch backend)because that's from ccs before moved to monai and pytorch.The rest of the models are new and they are from pytorch / We use Monai as base framework for training / models Etc
+Current Serving Framework: NA
+Current AI Software Stack: Keras, PyTorch
+Model/s: Custom U-Net, DenseNet
+OS: Linux Ubuntu 22.04 – running Docker container
+Data Pipeline: 5 models in pipeline:-localization model analyzes MIPs to predict a 3D bounding box/crops the heart region, a heart segmentation model generates a precise anatomical mask for each slice, then a specialized calcium model predicts calcium lesions within the segmented heart and calcium scoring, predictions are checked for false positives and a valve classifier analyzes a cropped axial MIP to identify any subtle valve-related artifacts.​
+Training | Inference
+Deployment Type: [Training] Public cloud; [Inference] On premise edge device – desktop HP
+Hardware: [Training] Training on N1-standard-4 16G RAM with T4 16G GPU at GCP; [Inference] Desktop HP Z2 Mini G1i U9 64G RAM CPU Only
+[NOTES] Deployment type by 2

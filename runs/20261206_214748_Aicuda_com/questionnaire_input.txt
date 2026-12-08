@@ -1,0 +1,15 @@
+[SLIDE 1]
+Aicuda.com
+ISV AI solution
+Tech Questionnaire
+Product Description: Aicuda application solution oriented analytic platform.
+Current AI Framework: Pytorch
+Current Serving Framework: Yolo docker container
+Current AI Software Stack: Python library, CUDA, and NVIDIA Container Runtime
+Model/s: Yolo26
+OS: Ubuntu 24.04LTS
+Data Pipeline: Pre-processing: image resizing. Post-processing: NMS followed by Norfair tracking
+Training | Inference
+Deployment Type: [Training] NA; [Inference] Edge Device, Edge Servers, Cloud - Private Cloud
+Hardware: [Training] NA; [Inference] Like to experience Intel CPU Ultra9 285K (or Ultra 7/9 series) , Xeon 634/638 (or 6-series) in workstation and server in embedded skus with openVino.To compare the current i5/i7/xeon silver 4514/xeon gold 6538 with nvidia GPU (RTX from entry RTXA1000/RTX3050 to RTXA6000) performance.
+[NOTES] Deployment type by 2
